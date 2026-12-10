@@ -1,6 +1,27 @@
 {
   "name": "config-mask-decoder",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps key=value lines about a planned Solana v1 transaction (payload bytes, accounts, compute units) in a SHA-256 hashed JSON record with a byte meter against the 4,096-byte limit. It does not decode a config mask. Runs locally.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "simd-0385",
+    "transaction-config",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/config-mask-decoder/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/config-mask-decoder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/config-mask-decoder/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

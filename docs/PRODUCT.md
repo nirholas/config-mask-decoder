@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Explain the v1 u32 config mask and its fixed-width resource values.
+Record planned Solana v1 resource figures (`payloadBytes`, `accounts`, `computeUnits` and similar) as `key=value` lines in a hashed JSON record, and show how it sizes against the 4,096-byte transaction v1 limit. It does not decode a config mask.
 
 ## User flow
 

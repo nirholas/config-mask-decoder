@@ -2,7 +2,7 @@
   "slug": "config-mask-decoder",
   "name": "Config Mask Decoder",
   "kind": "tooling",
-  "description": "Explain the v1 u32 config mask and its fixed-width resource values.",
+  "description": "Static browser tool that wraps key=value lines about a planned Solana v1 transaction (payload bytes, accounts, compute units) in a SHA-256 hashed JSON record with a byte meter against the 4,096-byte limit. It does not decode a config mask. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
